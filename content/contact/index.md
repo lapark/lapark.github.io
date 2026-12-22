@@ -13,7 +13,7 @@ weight: -100
 Laurence is based in the [Centre for Research in Mathematics and Data Science](https://www.westernsydney.edu.au/crmds) at [Western Sydney University](https://www.westernsydney.edu.au).
 
 
-- Name: Assoc. Prof. Laurence A. F. Park
+- Name: Prof. Laurence A. F. Park
 - Department: Artificial Intelligence and Data Science.
 - Address: School of Computer, Data and Mathematical Sciences,
            Western Sydney University,
